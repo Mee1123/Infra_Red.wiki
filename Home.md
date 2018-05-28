@@ -1,5 +1,3 @@
-# Welcome to the Infra_Red wiki!
-
 2018/5/1_15:52
 # 時間割作成支援
  時間割の作成をサポートする。
